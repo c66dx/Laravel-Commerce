@@ -172,34 +172,36 @@ La aplicación estará disponible en `http://localhost:8000`
 
 ## 📁 Estructura del Proyecto
 
+```
 ecommerce-laravel/
 ├── app/
-│ ├── Http/Controllers/
-│ │ ├── admin/ # Controladores del panel admin
-│ │ ├── AuthController.php
-│ │ ├── CartController.php
-│ │ ├── FrontController.php
-│ │ └── ShopController.php
-│ ├── Models/ # Modelos Eloquent
-│ ├── Middleware/ # Middleware personalizado
-│ └── Helpers/ # Funciones helper
+│   ├── Http/Controllers/
+│   │   ├── admin/              # Controladores del panel admin
+│   │   ├── AuthController.php
+│   │   ├── CartController.php
+│   │   ├── FrontController.php
+│   │   └── ShopController.php
+│   ├── Models/                 # Modelos Eloquent
+│   ├── Middleware/             # Middleware personalizado
+│   └── Helpers/                # Funciones helper
 ├── database/
-│ ├── migrations/ # Migraciones de BD
-│ └── seeders/ # Seeders
+│   ├── migrations/             # Migraciones de BD
+│   └── seeders/                # Seeders
 ├── resources/
-│ ├── views/
-│ │ ├── admin/ # Vistas del panel admin
-│ │ └── front/ # Vistas de la tienda
-│ ├── css/
-│ └── js/
+│   ├── views/
+│   │   ├── admin/              # Vistas del panel admin
+│   │   └── front/              # Vistas de la tienda
+│   ├── css/
+│   └── js/
 ├── public/
-│ ├── admin-assets/ # Assets del panel admin
-│ ├── front-assets/ # Assets de la tienda
-│ ├── uploads/ # Imágenes subidas
-│ └── temp/ # Imágenes temporales
+│   ├── admin-assets/           # Assets del panel admin
+│   ├── front-assets/           # Assets de la tienda
+│   ├── uploads/                # Imágenes subidas
+│   └── temp/                   # Imágenes temporales
 └── routes/
-├── web.php # Rutas web
-└── api.php # Rutas API
+    ├── web.php                 # Rutas web
+    └── api.php                 # Rutas API
+```
 
 
 
